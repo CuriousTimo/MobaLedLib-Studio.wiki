@@ -2,7 +2,7 @@
 
 When you start the app without a layout, you see the start screen. On the left are the layouts you opened recently. On the right you start a new one.
 
-![The start screen](images/start.png)
+![The start screen](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/start.png)
 
 There are three ways to begin.
 

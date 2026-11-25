@@ -62,4 +62,4 @@ MobaLedLib needs a set of other libraries, and only certain versions work togeth
 
 Open the app, open a layout and choose **Arduino › Upload…**. At the top of the window it should say, in green, **"arduino-cli … · MobaLedLib sketch found"**. If not, see [Troubleshooting](Troubleshooting).
 
-![The upload window has found arduino-cli and MobaLedLib](images/upload.png)
+![The upload window has found arduino-cli and MobaLedLib](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/upload.png)

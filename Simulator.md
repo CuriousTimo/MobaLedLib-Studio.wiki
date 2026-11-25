@@ -2,7 +2,7 @@
 
 The simulator shows what your LEDs will do, on screen, without an Arduino: houses that light room by room, flickering gas lamps, a level crossing, and signals that change aspect when you press a button. You can test a sheet at your desk before you upload it.
 
-![The simulator with the signals of a station](images/sim-signals.png)
+![The simulator with the signals of a station](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/sim-signals.png)
 
 ## How it works
 
@@ -30,13 +30,13 @@ To simulate a change in the table, close the window with **Done** and open **Sim
 
 ## The window
 
-![The simulator with the Adorf example](images/sim-adorf.png)
+![The simulator with the Adorf example](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/sim-adorf.png)
 
 From top to bottom:
 
 ### 1. The LEDs, per channel
 
-![The LED strip, per LED channel](images/sim-strip.png)
+![The LED strip, per LED channel](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/sim-strip.png)
 
 Every dot is one LED in chain order, grouped per **LED channel**: channel 0 is the main LED output, a second output gets its own line. The dots show the colour the LED has right now.
 
@@ -48,7 +48,7 @@ Every dot is one LED in chain order, grouped per **LED channel**: channel 0 is t
 
 Each signal of the sheet is drawn with its lamps, lit live from the simulated LEDs. Below it is a **button per aspect**:
 
-![Signals with a button per aspect](images/sim-signal-buttons.png)
+![Signals with a button per aspect](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/sim-signal-buttons.png)
 
 Click a button and the signal changes aspect, as on the layout. A click is a short press on that aspect's input, the same as a DCC accessory command from your command station. The signal stays in the last aspect you pressed. The highlighted button shows the current aspect.
 

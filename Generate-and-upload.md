@@ -4,7 +4,7 @@
 
 **Arduino › Show Generated Code** (Ctrl+Shift+H) shows the `LEDs_AutoProg.h` of the current sheet, as the Excel tool writes it. **Copy** puts it on the clipboard.
 
-![The generated LEDs_AutoProg.h](images/header.png)
+![The generated LEDs_AutoProg.h](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/header.png)
 
 You don't have to copy it yourself: uploading does that for you. The view is there to look inside, or to compare it with the Excel tool (see [Help with testing](Help-with-testing)).
 
@@ -17,7 +17,7 @@ You don't have to copy it yourself: uploading does that for you. The view is the
 5. **Port:** choose the port of your Arduino. Plugged it in after opening the window? Click ↻ to search again.
 6. Click **Compile & upload**.
 
-![The upload window](images/upload.png)
+![The upload window](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/upload.png)
 
 The bar shows the three steps, **Generate**, **Compile** and **Upload**, and the black field shows the compiler's output as it runs. **Compile only** checks that everything compiles without uploading.
 

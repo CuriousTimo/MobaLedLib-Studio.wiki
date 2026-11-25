@@ -2,7 +2,7 @@
 
 The main window has four parts:
 
-![The main window](images/main.png)
+![The main window](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/main.png)
 
 | Part | Where | What it does |
 |---|---|---|
@@ -38,7 +38,7 @@ Type in the **Filter…** field above the table to search. **Table | Chain** swi
    - Under the effect, the settings of *Gas lamps*: its lamps (`GAS_LIGHT` …).
 5. The table now shows *4 LEDs · #6*: the lamps take LEDs 6 to 9.
 
-![The effect gallery](images/gallery.png)
+![The effect gallery](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/gallery.png)
 
 The gallery holds all 285 effects of MobaLedLib 3.5.0, sorted into **Light**, **Switching**, **Configuration**, **Dynamics**, **Sound** and **Extensions**. The descriptions come from the Excel tool. Choose their language at the top right: English, German, Dutch, French, Italian, Spanish or Danish. Only English and German are written by the MobaLedLib authors; the others are the Excel tool's machine translations.
 
@@ -46,7 +46,7 @@ To give an existing row another effect, use **Change…** in the inspector.
 
 ## The inspector
 
-![A signal selected in the inspector](images/signal.png)
+![A signal selected in the inspector](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/signal.png)
 
 - **Effect:** the name, a short description and the effect's own settings. The forms come from the Excel tool's parameter descriptions, with lists, default values and limits. Houses and gas lights get a room list.
 - **Trigger:**
@@ -77,4 +77,4 @@ One sheet is one LED Arduino. Click **+ New sheet** on the left to add one, and 
 
 **File › Layout Settings…** (Ctrl+,) holds the settings of the Excel tool's *Config* page: the controller and board, the standard times of `House()`, the DCC address offset (4 for Roco and some others), SPI between the DCC and LED Arduino, the LED color test mode and the language.
 
-![Layout settings](images/settings.png)
+![Layout settings](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/settings.png)

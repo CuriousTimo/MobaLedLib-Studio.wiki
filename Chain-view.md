@@ -7,7 +7,7 @@ WS2812 LEDs and WS2811 modules sit one after the other on one data wire: the **L
 
 ## The chain per LED channel
 
-![Chain view of the Adorf example](images/chain.png)
+![Chain view of the Adorf example](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/chain.png)
 
 For every LED channel (LED output of the Arduino) you see:
 
@@ -23,7 +23,7 @@ In Excel the columns **Distributor number** and **Connector number** are for doc
 
 Every distributor is drawn as an **MLL201 "Verteiler Pro"** with its 12 outputs:
 
-![A distributor drawn as an MLL201](images/chain-dist.png)
+![A distributor drawn as an MLL201](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/chain-dist.png)
 
 - Outputs with rows on them are **marked in green**. Click an output to select its first row.
 - Unused outputs are dimmed and their **DIP switch** is outlined. On the MLL201 an unused output is bridged by closing its DIP switch, otherwise the chain stops there.
@@ -38,7 +38,7 @@ The view also tells you when something doesn't add up:
 
 ## Signals in the chain
 
-![Signals in the chain](images/chain-dist2.png)
+![Signals in the chain](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/chain-dist2.png)
 
 A row whose effect is one of the DB light signals of the Excel tool (H/V, Ks, Sh signals) is drawn as that signal. Hover over a lamp to see which LED and which output light it. A signal on a WS2811 with single outputs shows `C1-6`: it uses outputs 1 to 6 of the WS2811 modules from that LED number on.
 

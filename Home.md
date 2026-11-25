@@ -2,7 +2,7 @@
 
 MobaLedLib Studio is a desktop app for Windows, macOS and Linux. It does the job of the Excel **Program Generator** of the [MobaLedLib](https://github.com/Hardi-St/MobaLedLib): you list the lights, signals and other effects of your layout, and the app writes the `LEDs_AutoProg.h` for your Arduino and uploads it. You don't need Excel or macros.
 
-![MobaLedLib Studio with the example layout "Adorf station"](images/main.png)
+![MobaLedLib Studio with the example layout "Adorf station"](https://github.com/CuriousTimo/MobaLedLib-Studio/wiki/images/main.png)
 
 > [!WARNING]
 > **Beta, untested on real hardware.** The generated `LEDs_AutoProg.h` has not yet been compared with what the Excel tool writes. Try it out, but don't rely on it for your layout yet. Your test results are very welcome: see [Help with testing](Help-with-testing).
